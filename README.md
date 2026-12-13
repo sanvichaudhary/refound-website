@@ -103,12 +103,6 @@ Open **My Reports** to see the items you have submitted.
 ### First time here?
 Start the **Demo Tour** to be guided through the app step by step.
 
-## Screenshots
-| Home | Browse Items | Upload Found |
-|------|--------------|--------------|
-| ![Home](docs/home.png) | ![Browse](docs/browse.png) | ![Upload](docs/upload.png) |
-
-> Add your screenshots to a `docs/` folder and match the file names above, or delete this section.
 
 ## Design Thinking Process
 | Stage | What we did |
@@ -213,7 +207,7 @@ To deploy your own copy:
 ## FAQ
 
 **Is this a real service running on my campus?**
-No. ReFound is a working prototype built for a course project. It demonstrates the idea and the complete user flow.
+No. ReFound is a working prototype built for now. It demonstrates the idea and the complete user flow.
 
 **Is my data saved permanently?**
 The prototype uses sample data and has no production database. Please do not enter sensitive personal information in the demo.
