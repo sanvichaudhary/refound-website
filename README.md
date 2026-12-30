@@ -14,26 +14,6 @@
 </div>
 
 ---
-
-## Table of Contents
-1. [About the Project](#about-the-project)
-2. [Problem Statement](#problem-statement)
-3. [Our Solution](#our-solution)
-4. [Key Features](#key-features)
-5. [Pages Overview](#pages-overview)
-6. [How to Use ReFound](#how-to-use-refound)
-7. [Screenshots](#screenshots)
-8. [Design Thinking Process](#design-thinking-process)
-9. [Tech Stack](#tech-stack)
-10. [Getting Started](#getting-started)
-11. [Project Structure](#project-structure)
-12. [Deployment](#deployment)
-13. [Troubleshooting](#troubleshooting)
-14. [FAQ](#faq)
-15. [Limitations](#limitations)
-16. [Future Scope](#future-scope)
-17. [Team](#team)
-
 ---
 
 ## About the Project
@@ -42,6 +22,7 @@
 The project was built for a **Design Thinking** course and follows the complete process: understanding users through a survey, defining the problem, ideating solutions, and building a clickable, working prototype.
 
 **Live demo:** https://refound-app.vercel.app
+
 **Source code:** https://github.com/sanvichaudhary/refound-website
 
 ## Problem Statement
@@ -230,9 +211,5 @@ You are welcome to view it and learn from it. Please credit the team if you reus
 
 
 <div align="center">
-
 Built as a Design Thinking  project prototype.
-
-If you found this useful, consider giving the repo a star.
-
 </div>
